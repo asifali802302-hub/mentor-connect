@@ -1,0 +1,16 @@
+# Backend
+server/target/
+server/*.log
+server/.mvn/
+
+# Frontend
+client/node_modules/
+client/.next/
+client/out/
+client/.env.local
+client/.vercel/
+
+# OS & Misc
+.DS_Store
+*.log
+.env
