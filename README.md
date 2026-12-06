@@ -1,12 +1,21 @@
 # 🚀 MentorConnect — 1-on-1 Live Mentor–Student Collaboration Platform (Java Stack)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://mentor-connect-alpha-pearl.vercel.app)
+[![Backend API](https://img.shields.io/badge/API%20Live-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://mentor-connect-api-jxth.onrender.com)
+[![Swagger Docs](https://img.shields.io/badge/API%20Docs-Swagger%20OpenAPI%203-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://mentor-connect-api-jxth.onrender.com/swagger-ui/index.html)
 [![Spring Boot](https://img.shields.io/badge/Backend-Spring%20Boot%203.4%20+%20Java%2021-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js%2015%20+%20TypeScript-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![WebSockets](https://img.shields.io/badge/Real--Time-STOMP%20+%20SockJS-blue?style=for-the-badge)](https://spring.io/guides/gs/messaging-stomp-websocket)
-[![WebRTC](https://img.shields.io/badge/Video-WebRTC%20Peer--to--Peer-emerald?style=for-the-badge)](https://webrtc.org)
-[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%20/%20H2%20JPA-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 
 An industry-grade, real-time **1-on-1 Mentorship & Collaborative Coding Platform** built with **Java 21 + Spring Boot**, **Spring Security (JWT)**, **Spring WebSocket (STOMP + SockJS)**, **WebRTC Video Calling**, **Next.js (TypeScript)**, **Tailwind CSS**, and **Monaco Editor**.
+
+---
+
+## 🌐 Live Production Links
+
+* **🚀 Live Frontend App (Vercel):** [https://mentor-connect-alpha-pearl.vercel.app](https://mentor-connect-alpha-pearl.vercel.app)
+* **⚙️ Backend REST & STOMP WebSocket API (Render):** [https://mentor-connect-api-jxth.onrender.com](https://mentor-connect-api-jxth.onrender.com)
+* **📖 Swagger OpenAPI 3 Documentation:** [https://mentor-connect-api-jxth.onrender.com/swagger-ui/index.html](https://mentor-connect-api-jxth.onrender.com/swagger-ui/index.html)
+* **💻 GitHub Repository:** [https://github.com/asifali802302-hub/mentor-connect](https://github.com/asifali802302-hub/mentor-connect)
 
 ---
 
